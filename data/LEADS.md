@@ -1,4 +1,4 @@
-# Esnaf Radar — 2026-12-06
+# Esnaf Radar — 2026-12-07
 
 Toplam 222 işletme · sıcak (skor 5+, WhatsApp'lı) 178 · bugün yeni 0
 
