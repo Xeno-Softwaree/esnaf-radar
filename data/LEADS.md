@@ -1,6 +1,6 @@
 # Esnaf Radar — 2026-12-25
 
-Toplam 256 işletme · sıcak (skor 5+, WhatsApp'lı) 203 · bugün yeni 2
+Toplam 257 işletme · sıcak (skor 5+, WhatsApp'lı) 203 · bugün yeni 2
 
 Linke dokun, WhatsApp mesaj hazır açılır. Günde 20-30 tane, aralıklı gönder.
 
